@@ -2,7 +2,7 @@
 
 **3D Smart Air Quality Monitoring, Forecasting & Health Alerts**
 
-🔗 **Live Demo:** https://animated-halva-9d98dc.netlify.app
+🔗 **Live Demo:**[ https://animated-halva-9d98dc.netlify.app](https://airaware33.netlify.app/)
 
 ## About
 AirAware turns air quality data into an interactive 3D experience, so people can see how polluted their city is and what they can do about it.
